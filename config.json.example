@@ -1,0 +1,6 @@
+{
+  "token": "COLOQUE_O_TOKEN_DO_BOT_AQUI",
+  "ownerId": "COLOQUE_SEU_ID_AQUI",
+  "concurrency": 10,
+  "messageConcurrency": 12
+}

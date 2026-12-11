@@ -1,0 +1,19 @@
+{
+  "name": "discordjs-v14-nuke-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot de nuke para Discord com painel em Components V2.",
+  "license": "MIT",
+  "author": "iammatheuszn",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "14.28.1"
+  }
+}
