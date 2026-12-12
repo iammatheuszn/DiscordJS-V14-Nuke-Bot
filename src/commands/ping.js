@@ -18,6 +18,7 @@ module.exports = {
       : 'Indisponível';
 
     await interaction.editReply({
+      flags: MessageFlags.IsComponentsV2,
       components: [
         createContainer([
           '## Pong',
