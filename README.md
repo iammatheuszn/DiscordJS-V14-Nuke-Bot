@@ -1,65 +1,41 @@
-# DiscordJS V14 Nuke Bot
+# Nuke Bot
 
-Bot de nuke para Discord em JavaScript com painel em Components V2. Todas as ações são configuradas pelo comando `/painel`, restrito ao dono definido no `config.json`.
+Bot de nuke pra servidor de teste. O `/painel` é restrito ao ID que você colocar em `ownerId`.
 
-## Recursos
+## O que ele faz
 
-- Painel `/painel` com campos e módulos configuráveis
-- Upload automático dos emojis de `sets/` e `src/assets/` para o bot
-- Alteração do nome e do ícone do servidor
-- Exclusão de canais, categorias e cargos
-- Criação de canais em massa com o mesmo nome
-- Envio de mensagens enquanto os canais são criados
-- Execução paralela com repetição automática em caso de limite do Discord
-- Resumo da execução enviado por DM
+- Muda nome e ícone do servidor.
+- Apaga canais, categorias e cargos.
+- Cria vários canais com o mesmo nome.
+- Manda mensagens enquanto os canais são criados.
+- Executa em paralelo e tenta de novo quando a Discord limita as requisições.
+- Envia um resumo da execução na DM.
 
-## Requisitos
+## Rodando
 
-- Node.js 20 ou superior
-- Bot com permissão de administrador no servidor
-- Token e ID do dono no `config.json`
-
-## Instalação
-
-1. Instale o [Node.js](https://nodejs.org/).
-2. Clone o repositório e instale as dependências:
+Node.js 20 ou superior.
 
 ```bash
 npm install
+copy config.json.example config.json
 ```
 
-3. Copie `config.json.example` para `config.json` e preencha `token` e `ownerId`.
-4. Coloque os emojis em `sets/` (o nome do arquivo vira o nome do emoji).
-5. Inicie o bot com `start.bat` ou `npm start`.
+No Linux ou macOS, use `cp`.
 
-Os emojis de `sets/` e `src/assets/` são enviados automaticamente para o bot durante a inicialização.
+Preencha `token` e `ownerId` e inicie com `npm start` ou `start.bat`.
 
-## Uso
+Os emojis de `sets/` e `src/assets/` são enviados pro bot durante a inicialização. O nome do arquivo vira o nome do emoji.
 
-Execute `/painel` no servidor. Ajuste servidor, ícone, canais, mensagens e módulos, depois clique em `executar`.
+## Usando
 
-O comando só funciona para o ID definido em `ownerId`.
+Rode `/painel` no servidor, ajuste servidor, ícone, canais, mensagens e módulos, e clique em `executar`.
 
-## Estrutura
+O comando só responde para o ID definido em `ownerId`.
 
-```text
-.
-├── sets
-├── src
-│   ├── assets
-│   ├── commands
-│   ├── events
-│   └── functions
-├── config.json.example
-├── index.js
-├── start.bat
-└── package.json
-```
+## Cuidado
 
-## Aviso
-
-A execução apaga canais, categorias e cargos do servidor. Use apenas em servidores de teste.
+Isso apaga canais, categorias e cargos de verdade. Use em servidor de teste. Não tem desfazer.
 
 ## Licença
 
-Distribuído sob a [Licença MIT](LICENSE).
+MIT.
